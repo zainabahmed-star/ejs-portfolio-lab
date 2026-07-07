@@ -1,0 +1,9 @@
+<%- include('./partials/nav') %>
+
+<% skills.forEach(function (item) { %>
+    <li>
+        <%= item.name %>: <%= item.category %>: <%= item.level %>: <%= item.description %>
+    </li>
+<% }) %>
+
+

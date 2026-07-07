@@ -1,0 +1,17 @@
+<%- include('./partials/nav') %>
+
+<% projects.forEach(function (item) { %>
+    <li>
+   <%     if (projectId === item.id){ %>
+            <ul>
+                <img src="<%= item.image %>">
+                <li><%= item.description %> </li> 
+                <li><%= item.technologies %></li>  
+                <li><%= item.features %> </li> 
+                <li><%= item.status %></li>
+                <li><%= item.reflection %></li> 
+            </ul>
+        <% } %>
+    </li>
+<% }) %>
+

@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&family=Righteous&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    background-color: rgb(206, 206, 243);
+    font-family: "Righteous", sans-serif;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+nav a:hover {
+    color: rgb(42, 199, 208);
+}
+
+nav a{
+    text-decoration: none;
+}
+
+li {
+    padding: 20px;
+}
+
+img {
+    width: 250px;
+    display: flex;
+}

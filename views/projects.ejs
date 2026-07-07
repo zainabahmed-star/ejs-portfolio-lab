@@ -1,0 +1,12 @@
+<%- include('./partials/nav') %>
+
+
+
+<ul>
+<% projects.forEach(function (item) { %>
+    <li>
+       <a href="/projects/<%= item.id %>"><%= item.title %> </a> 
+    </li>
+<% }) %>
+</ul>
+
